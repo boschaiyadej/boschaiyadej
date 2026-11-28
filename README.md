@@ -1,86 +1,86 @@
 # Hi 👋 I'm Bosch (Ratchapong Chaiyadej)
 
-## Fullstack Web Developer & HSE Systems Builder
+## Fullstack Web Developer & Occupational Health & Safety
 - 🌍 Based in Samut Prakan, Thailand
-- ✉️ Contact: [boschaiyadej@gmail.com](mailto:r.chaiyadej@gmail.com)
-- 🛠️ Building fullstack web applications, risk assessment platforms, and operational safety systems
+- ✉️ Contact: [r.chaiyadej@gmail.com](mailto:r.chaiyadej@gmail.com)
+- 🛠️ Building fullstack web applications, occupational risk & compliance tools, and operational safety platforms
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack & Capabilities
 
-### Frontend & UI
+### Core Fullstack & UI Architecture
 <p align="left">
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TypeScript" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript" />
+    <img src="https://skillicons.dev/icons?i=ts" width="38" height="38" alt="TypeScript" />
   </a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" />
+    <img src="https://skillicons.dev/icons?i=react" width="38" height="38" alt="React" />
   </a>
   <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36" alt="Next.js" />
+    <img src="https://skillicons.dev/icons?i=nextjs" width="38" height="38" alt="Next.js" />
   </a>
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36" alt="Tailwind CSS" />
+    <img src="https://skillicons.dev/icons?i=tailwind" width="38" height="38" alt="Tailwind CSS" />
   </a>
   <a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer">
-    <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" width="36" height="36" alt="shadcn/ui" />
+    <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" width="38" height="38" alt="shadcn/ui" />
   </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML5" />
-  </a>
-  <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS3" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=js" width="38" height="38" alt="JavaScript" />
   </a>
 </p>
 
-### Backend & Database
+### Data, Persistence & Analytics
 <p align="left">
-  <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js" />
-  </a>
   <a href="https://www.prisma.io/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=prisma" width="36" height="36" alt="Prisma" />
+    <img src="https://skillicons.dev/icons?i=prisma" width="38" height="38" alt="Prisma" />
   </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=postgres" width="36" height="36" alt="PostgreSQL" />
+    <img src="https://skillicons.dev/icons?i=postgres" width="38" height="38" alt="PostgreSQL" />
   </a>
   <a href="https://supabase.io/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=supabase" width="36" height="36" alt="Supabase" />
+    <img src="https://skillicons.dev/icons?i=supabase" width="38" height="38" alt="Supabase" />
+  </a>
+  <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=nodejs" width="38" height="38" alt="Node.js" />
   </a>
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python" />
+    <img src="https://skillicons.dev/icons?i=python" width="38" height="38" alt="Python" />
   </a>
 </p>
 
-### Workflow, Package & Deployment
+### Engineering Workflow & Delivery
 <p align="left">
   <a href="https://pnpm.io/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=pnpm" width="36" height="36" alt="pnpm" />
+    <img src="https://skillicons.dev/icons?i=pnpm" width="38" height="38" alt="pnpm" />
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git" />
+    <img src="https://skillicons.dev/icons?i=git" width="38" height="38" alt="Git" />
   </a>
   <a href="https://vercel.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=vercel" width="36" height="36" alt="Vercel" />
+    <img src="https://skillicons.dev/icons?i=vercel" width="38" height="38" alt="Vercel" />
   </a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=vscode" width="36" height="36" alt="VS Code" />
+    <img src="https://skillicons.dev/icons/i=vscode" width="38" height="38" alt="VS Code" />
   </a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=figma" width="36" height="36" alt="Figma" />
+    <img src="https://skillicons.dev/icons?i=figma" width="38" height="38" alt="Figma" />
   </a>
 </p>
+
+| Layer | Core Stack | Practical Focus |
+| :--- | :--- | :--- |
+| **Frontend & UI** | TypeScript, React, Next.js, Tailwind CSS, shadcn/ui | Type-safe web apps, structured component UI, and clear operational dashboards |
+| **Backend & Data** | Node.js, Prisma, PostgreSQL, Supabase, Python | Relational data modeling, compliance & risk workflows, and analytical processing |
+| **Workflow & Delivery** | pnpm, Git, Vercel, VS Code, Figma | Clean dependency management, version control, preview deployments, and UI design |
 
 ---
 
-## Featured Focus Areas
-- **Chemical & Regulatory Compliance Web Apps:** SDS data management, GHS/NFPA hazard labeling, compatibility logic, and statutory reporting workflows.
-- **Occupational Health & Risk Screening:** Offline-capable assessment tools and statistical/ML risk scoring pipelines.
-- **Multilingual Safety & Training Portals:** Structured onboarding, examination flows, and operational media/announcement tooling.
+## What I Build
+- **Chemical & Regulatory Compliance Systems:** SDS management, GHS/NFPA hazard labeling, compatibility checks, and statutory reporting workflows.
+- **Occupational Health & Risk Screening:** Structured risk assessment web apps, offline-ready workflows, and statistical/data-driven scoring models.
+- **Safety Training & Operational Portals:** Induction and examination systems, clear SOP/announcement tooling, and practical internal utilities.
 
 ---
 
