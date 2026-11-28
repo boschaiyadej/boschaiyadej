@@ -2,7 +2,7 @@
 
 ## Fullstack Web Developer & HSE Systems Builder
 - 🌍 Based in Samut Prakan, Thailand
-- ✉️ Contact: [boschaiyadej@gmail.com](mailto:boschaiyadej@gmail.com)
+- ✉️ Contact: [boschaiyadej@gmail.com](mailto:r.chaiyadej@gmail.com)
 - 🛠️ Building fullstack web applications, risk assessment platforms, and operational safety systems
 
 ---
@@ -12,66 +12,66 @@
 ### Frontend & UI
 <p align="left">
   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" />
+    <img src="https://skillicons.dev/icons?i=ts" width="36" height="36" alt="TypeScript" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" />
+    <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript" />
   </a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" />
+    <img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" />
   </a>
   <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" />
+    <img src="https://skillicons.dev/icons?i=nextjs" width="36" height="36" alt="Next.js" />
   </a>
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" />
+    <img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36" alt="Tailwind CSS" />
   </a>
   <a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer">
     <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" width="36" height="36" alt="shadcn/ui" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" />
+    <img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML5" />
   </a>
   <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" />
+    <img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS3" />
   </a>
 </p>
 
 ### Backend & Database
 <p align="left">
   <a href="https://nodejs.org/en/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" />
+    <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js" />
   </a>
   <a href="https://www.prisma.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/prisma.svg" width="36" height="36" alt="Prisma" />
+    <img src="https://skillicons.dev/icons?i=prisma" width="36" height="36" alt="Prisma" />
   </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" />
+    <img src="https://skillicons.dev/icons?i=postgres" width="36" height="36" alt="PostgreSQL" />
   </a>
   <a href="https://supabase.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" />
+    <img src="https://skillicons.dev/icons?i=supabase" width="36" height="36" alt="Supabase" />
   </a>
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" />
+    <img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python" />
   </a>
 </p>
 
 ### Workflow, Package & Deployment
 <p align="left">
   <a href="https://pnpm.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pnpm-colored.svg" width="36" height="36" alt="pnpm" />
+    <img src="https://skillicons.dev/icons?i=pnpm" width="36" height="36" alt="pnpm" />
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
+    <img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git" />
   </a>
   <a href="https://vercel.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vercel-dark.svg" width="36" height="36" alt="Vercel" />
+    <img src="https://skillicons.dev/icons?i=vercel" width="36" height="36" alt="Vercel" />
   </a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" />
+    <img src="https://skillicons.dev/icons?i=vscode" width="36" height="36" alt="VS Code" />
   </a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" />
+    <img src="https://skillicons.dev/icons?i=figma" width="36" height="36" alt="Figma" />
   </a>
 </p>
 
