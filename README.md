@@ -56,10 +56,10 @@
     <img src="https://cdn.simpleicons.org/anthropic/white" width="38" height="38" alt="Claude Code" />
   </a>
   <a href="https://chatgpt.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/openai/74AA9C" width="38" height="38" alt="GPT" />
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="38" height="38" alt="ChatGPT / GPT" />
   </a>
-  <a href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=bots" width="38" height="38" alt="OpenBot" />
+  <a href="https://openbot.run" target="_blank" rel="noreferrer">
+    <img src="https://openbot.run/favicon.ico" width="38" height="38" alt="OpenBot" />
   </a>
   <a href="https://aistudio.google.com/" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="38" height="38" alt="Google AI Studio & Gemini" />
