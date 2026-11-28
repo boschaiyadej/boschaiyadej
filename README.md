@@ -1,7 +1,7 @@
 # Hi 👋 I'm Bosch (Ratchapong Chaiyadej)
 
-## Fullstack Web Developer & Occupational Health & Safety
-- 🌍 Based in Samut Prakan, Thailand
+## Occupational Health and Safety | Fullstack Web Developer 
+- 🌍 Based in Thailand
 - ✉️ Contact: [r.chaiyadej@gmail.com](mailto:r.chaiyadej@gmail.com)
 - 🛠️ Building fullstack web applications, occupational risk & compliance tools, and operational safety platforms
 
@@ -50,6 +50,25 @@
   </a>
 </p>
 
+### AI-Assisted Engineering & Workflows
+<p align="left">
+  <a href="https://docs.anthropic.com/en/docs/claude-code" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/anthropic/white" width="38" height="38" alt="Claude Code" />
+  </a>
+  <a href="https://chatgpt.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/openai/74AA9C" width="38" height="38" alt="GPT" />
+  </a>
+  <a href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=bots" width="38" height="38" alt="OpenBot" />
+  </a>
+  <a href="https://aistudio.google.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="38" height="38" alt="Google AI Studio & Gemini" />
+  </a>
+  <a href="https://notebooklm.google.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/google/4285F4" width="38" height="38" alt="NotebookLM & AI Tooling" />
+  </a>
+</p>
+
 ### Engineering Workflow & Delivery
 <p align="left">
   <a href="https://pnpm.io/" target="_blank" rel="noreferrer">
@@ -62,7 +81,7 @@
     <img src="https://skillicons.dev/icons?i=vercel" width="38" height="38" alt="Vercel" />
   </a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons/i=vscode" width="38" height="38" alt="VS Code" />
+    <img src="https://skillicons.dev/icons?i=vscode" width="38" height="38" alt="VS Code" />
   </a>
   <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=figma" width="38" height="38" alt="Figma" />
@@ -73,14 +92,8 @@
 | :--- | :--- | :--- |
 | **Frontend & UI** | TypeScript, React, Next.js, Tailwind CSS, shadcn/ui | Type-safe web apps, structured component UI, and clear operational dashboards |
 | **Backend & Data** | Node.js, Prisma, PostgreSQL, Supabase, Python | Relational data modeling, compliance & risk workflows, and analytical processing |
+| **AI Workflows** | Claude Code, GPT, OpenBot, Google AI Studio, Gemini, NotebookLM | Multi-agent dev workflows, spec-driven coding, prototyping, and research synthesis |
 | **Workflow & Delivery** | pnpm, Git, Vercel, VS Code, Figma | Clean dependency management, version control, preview deployments, and UI design |
-
----
-
-## What I Build
-- **Chemical & Regulatory Compliance Systems:** SDS management, GHS/NFPA hazard labeling, compatibility checks, and statutory reporting workflows.
-- **Occupational Health & Risk Screening:** Structured risk assessment web apps, offline-ready workflows, and statistical/data-driven scoring models.
-- **Safety Training & Operational Portals:** Induction and examination systems, clear SOP/announcement tooling, and practical internal utilities.
 
 ---
 
